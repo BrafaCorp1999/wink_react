@@ -1,29 +1,33 @@
 {
   "expo": {
-    "name": "wink_app_react",
+    "name": "Wink",
     "slug": "wink_app_react",
+    "owner": "brafacorp",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/logos/wink_icon.png",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/logos/wink_background.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
-    "ios": {
-      "supportsTablet": true
+    "updates": {
+      "url": "https://u.expo.dev/53232a35-d9d1-4fcc-97d5-fbec8c3c3693"
     },
     "android": {
+      "package": "com.brafacorp.wink_app_react",
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./assets/wink.png",
         "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
+      }
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "ios": {
+      "bundleIdentifier": "com.brafacorp.winkAppReact"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "53232a35-d9d1-4fcc-97d5-fbec8c3c3693"
+      }
     }
   }
 }
